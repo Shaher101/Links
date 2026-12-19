@@ -229,27 +229,6 @@
       padding: 0 4px;
     }
 
-    .edit-link-btn {
-      font-family: inherit;
-      font-size: 0.82rem;
-      font-weight: 800;
-      color: var(--navy);
-      background: var(--surface);
-      border: 2px solid var(--navy);
-      border-radius: 999px;
-      padding: 4px 12px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      box-shadow: 2px 2px 0 var(--lime);
-      transition: transform 0.12s ease;
-    }
-
-    .edit-link-btn:hover {
-      transform: translateY(-1px);
-    }
-
     /* Links list */
     .links-list {
       display: flex;
@@ -383,166 +362,7 @@
       color: var(--green);
     }
 
-    /* Modal */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(11, 19, 43, 0.55);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 50;
-    }
-
-    .modal-backdrop.open {
-      display: flex;
-    }
-
-    .modal {
-      width: 100%;
-      max-width: 480px;
-      max-height: 88vh;
-      background: var(--surface);
-      border: 3px solid var(--navy);
-      border-radius: 22px;
-      box-shadow: 6px 6px 0 var(--navy);
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-    }
-
-    .modal-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 14px 18px;
-      background: #f0fdf4;
-      border-bottom: 2.5px solid var(--navy);
-    }
-
-    .modal-header h3 {
-      font-size: 1.05rem;
-      font-weight: 900;
-      color: var(--navy);
-    }
-
-    .modal-body {
-      padding: 16px 18px;
-      overflow-y: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .edit-item {
-      border: 2px solid #cbd5e1;
-      border-radius: 14px;
-      padding: 10px 12px;
-      background: #f8fafc;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-    }
-
-    .edit-item-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .edit-label {
-      font-size: 0.85rem;
-      font-weight: 800;
-      color: var(--navy);
-    }
-
-    .edit-toggle {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--muted);
-      cursor: pointer;
-    }
-
-    .edit-input {
-      width: 100%;
-      font-family: inherit;
-      font-size: 0.84rem;
-      padding: 8px 10px;
-      border: 1.8px solid #94a3b8;
-      border-radius: 10px;
-      background: #ffffff;
-      color: var(--navy);
-      outline: none;
-    }
-
-    .edit-input:focus {
-      border-color: var(--green);
-      box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
-    }
-
-    .edit-input.ltr {
-      direction: ltr;
-      text-align: left;
-    }
-
-    .modal-footer {
-      padding: 12px 18px;
-      border-top: 2.5px solid var(--navy);
-      background: #f8fafc;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      justify-content: space-between;
-    }
-
-    .btn-primary,
-    .btn-secondary {
-      font-family: inherit;
-      font-size: 0.88rem;
-      font-weight: 800;
-      padding: 10px 16px;
-      border-radius: 12px;
-      border: 2.5px solid var(--navy);
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: transform 0.12s ease;
-    }
-
-    .btn-primary {
-      background: var(--green);
-      color: #ffffff;
-      box-shadow: 3px 3px 0 var(--navy);
-      flex: 1;
-      justify-content: center;
-    }
-
-    .btn-secondary {
-      background: var(--surface);
-      color: var(--navy);
-      box-shadow: 3px 3px 0 var(--lime);
-    }
-
-    .btn-primary:hover,
-    .btn-secondary:hover {
-      transform: translateY(-1px);
-    }
-
-    .helper-note {
-      font-size: 0.78rem;
-      color: var(--muted);
-      background: #fefce8;
-      border: 1.5px solid #fde047;
-      border-radius: 10px;
-      padding: 8px 10px;
-      font-weight: 600;
-    }
+    
 
     /* Toast */
     .toast {
@@ -609,13 +429,6 @@
     <!-- Links Header -->
     <div class="section-title">
       <h2>تابعني على كل المنصات</h2>
-      <button class="edit-link-btn" id="openEditBtn" type="button">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 20h9"></path>
-          <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
-        </svg>
-        تعديل الروابط
-      </button>
     </div>
 
     <!-- Rendered Links -->
@@ -627,25 +440,7 @@
     </footer>
   </main>
 
-  <!-- Edit Modal -->
-  <div class="modal-backdrop" id="editModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal">
-      <div class="modal-header">
-        <h3 id="modalTitle">تعديل روابط حساباتك</h3>
-        <button class="icon-btn" id="closeEditBtn" type="button" style="width:34px;height:34px;" aria-label="إغلاق">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-      <div class="modal-body" id="editFields"></div>
-      <div class="modal-footer">
-        <button class="btn-secondary" id="exportHtmlBtn" type="button">تحميل index.html</button>
-        <button class="btn-primary" id="saveEditBtn" type="button">حفظ التعديلات</button>
-      </div>
-    </div>
-  </div>
+  
 
   <div class="toast" id="toast">تم النسخ بنجاح!</div>
 
@@ -754,26 +549,7 @@
       contact: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>`
     };
 
-    const STORAGE_KEY = "for_data_and_tech_links_v3";
-
-    function loadLinks() {
-      try {
-        const saved = localStorage.getItem(STORAGE_KEY);
-        if (saved) {
-          const parsed = JSON.parse(saved);
-          if (Array.isArray(parsed) && parsed.length > 0) return parsed;
-        }
-      } catch (e) {}
-      return JSON.parse(JSON.stringify(DEFAULT_LINKS));
-    }
-
-    function saveLinksToStorage(links) {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(links));
-      } catch (e) {}
-    }
-
-    let linksState = loadLinks();
+    const linksState = DEFAULT_LINKS;
 
     function showToast(msg) {
       const toast = document.getElementById("toast");
@@ -823,16 +599,13 @@
       const active = linksState.filter((item) => item.enabled);
       list.innerHTML = active
         .map((item) => {
-          const isPlaceholder =
-            item.url.includes("YOUR_HANDLE") || item.url.includes("YOUR_EMAIL");
           return `
             <div class="link-row">
               <a class="link-card ${item.featured ? "featured" : ""}"
                  href="${escapeHtml(item.url)}"
                  target="${item.url.startsWith("mailto:") ? "_self" : "_blank"}"
                  rel="noopener noreferrer"
-                 data-link-id="${escapeHtml(item.id)}"
-                 data-placeholder="${isPlaceholder ? "1" : "0"}">
+                 data-link-id="${escapeHtml(item.id)}">
                 <div class="link-icon" style="color:${escapeHtml(item.color)};background:${escapeHtml(item.bg)};">
                   ${ICONS[item.id] || ICONS.github}
                 </div>
@@ -865,103 +638,9 @@
           copyText(btn.getAttribute("data-copy-url"), "تم نسخ الرابط!");
         });
       });
-
-      list.querySelectorAll(".link-card").forEach((card) => {
-        card.addEventListener("click", (e) => {
-          if (card.getAttribute("data-placeholder") === "1") {
-            e.preventDefault();
-            showToast("عدّل الرابط الأول من زر «تعديل الروابط»");
-            openEditModal();
-          }
-        });
-      });
     }
 
-    function openEditModal() {
-      const wrap = document.getElementById("editFields");
-      wrap.innerHTML =
-        `<div class="helper-note">حط روابط حساباتك الحقيقية واضغط <strong>«حفظ التعديلات»</strong>، وبعدها اضغط <strong>«تحميل index.html»</strong> عشان تاخد نسخة جاهزة للرفع مجاناً على GitHub Pages أو Netlify Drop.</div>` +
-        linksState
-          .map(
-            (item, idx) => `
-          <div class="edit-item" data-idx="${idx}">
-            <div class="edit-item-top">
-              <span class="edit-label">${escapeHtml(item.title)}</span>
-              <label class="edit-toggle">
-                <input type="checkbox" data-field="enabled" ${item.enabled ? "checked" : ""} />
-                ظاهر
-              </label>
-            </div>
-            <input class="edit-input" type="text" data-field="subtitle" value="${escapeHtml(item.subtitle)}" placeholder="وصف مختصر" />
-            <input class="edit-input ltr" type="text" data-field="url" value="${escapeHtml(item.url)}" placeholder="https://..." />
-          </div>
-        `
-          )
-          .join("");
-
-      document.getElementById("editModal").classList.add("open");
-    }
-
-    function closeEditModal() {
-      document.getElementById("editModal").classList.remove("open");
-    }
-
-    function collectEditedLinks() {
-      const updated = JSON.parse(JSON.stringify(linksState));
-      document.querySelectorAll("#editFields .edit-item").forEach((box) => {
-        const idx = Number(box.getAttribute("data-idx"));
-        updated[idx].enabled = box.querySelector('[data-field="enabled"]').checked;
-        updated[idx].subtitle = box.querySelector('[data-field="subtitle"]').value.trim();
-        updated[idx].url = box.querySelector('[data-field="url"]').value.trim() || "#";
-      });
-      return updated;
-    }
-
-    function downloadStandaloneHtml() {
-      linksState = collectEditedLinks();
-      saveLinksToStorage(linksState);
-      renderLinks();
-
-      const clone = document.documentElement.cloneNode(true);
-      const modal = clone.querySelector("#editModal");
-      if (modal) modal.classList.remove("open");
-      const toast = clone.querySelector("#toast");
-      if (toast) toast.classList.remove("show");
-      const cfg = clone.querySelector("#linksConfigScript");
-      if (cfg) {
-        cfg.textContent = "\n    const DEFAULT_LINKS = " + JSON.stringify(linksState, null, 2) + ";\n  ";
-      }
-
-      const blob = new Blob(["<!DOCTYPE html>\n" + clone.outerHTML], {
-        type: "text/html;charset=utf-8"
-      });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = "index.html";
-      document.body.appendChild(a);
-      a.click();
-      setTimeout(() => {
-        URL.revokeObjectURL(a.href);
-        document.body.removeChild(a);
-      }, 400);
-      showToast("تم تحميل ملف index.html جاهز للرفع!");
-    }
-
-    document.getElementById("openEditBtn").addEventListener("click", openEditModal);
-    document.getElementById("closeEditBtn").addEventListener("click", closeEditModal);
-    document.getElementById("editModal").addEventListener("click", (e) => {
-      if (e.target.id === "editModal") closeEditModal();
-    });
-
-    document.getElementById("saveEditBtn").addEventListener("click", () => {
-      linksState = collectEditedLinks();
-      saveLinksToStorage(linksState);
-      renderLinks();
-      closeEditModal();
-      showToast("تم حفظ روابطك بنجاح!");
-    });
-
-    document.getElementById("exportHtmlBtn").addEventListener("click", downloadStandaloneHtml);
+    
 
     document.getElementById("shareBtn").addEventListener("click", () => {
       const shareUrl = window.location.href;
